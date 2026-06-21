@@ -125,17 +125,6 @@ The workflow scores potential customer matches across the following parameters:
      - New customer request email recipient(s)
    - Customize email templates with your company branding
 
-### Environment Variables
-
-```
-QUOTE_FORM_WEBHOOK_URL=
-CUSTOMER_MASTER_API_URL=
-CUSTOMER_MASTER_API_KEY=
-APPROVED_QUOTE_SHEET_ID=
-SALES_EMAIL=
-APPROVAL_REVIEWER_EMAIL=
-NEW_CUSTOMER_EMAIL=
-```
 
 ## 📝 Workflow Steps
 
